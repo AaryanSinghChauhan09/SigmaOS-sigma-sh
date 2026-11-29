@@ -1,9 +1,28 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
 [component]
 name = "sigmaos-sigma-sh"
+kind = "tool"
 version = "0.1.0"
-description = "Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging"
+format = "source"
+id = "sigmaos-sigmaos-sigma-sh"
 license = "GPL-3.0-or-later"
+description = "Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging"
 
-[dependencies]
-sigmaos-sigma-sys = "0.1"
-sigmaos-sigma-kernel = "0.1"
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["sigmaos-sigma-sh"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Unit tests passing"
+next_milestone = "Integration with system profile"
+
+# ---
