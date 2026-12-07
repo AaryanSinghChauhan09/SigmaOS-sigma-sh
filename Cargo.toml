@@ -42,12 +42,6 @@ test = false
 required-features = ["sigmaos-target"]
 
 [[bin]]
-name = "pkg"
-path = "src/bin/pkg.rs"
-test = false
-required-features = ["sigmaos-target"]
-
-[[bin]]
 name = "kill"
 path = "src/bin/kill.rs"
 test = false
