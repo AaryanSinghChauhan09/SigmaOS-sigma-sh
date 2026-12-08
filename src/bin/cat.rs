@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! cat utility for SigmaOS.
 //!
 //! Reads and prints file contents via the read/open syscalls.

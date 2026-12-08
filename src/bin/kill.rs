@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! kill utility for SigmaOS.
 //!
 //! Sends signals to processes via the kill syscall.

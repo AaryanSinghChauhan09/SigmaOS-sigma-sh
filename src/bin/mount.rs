@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Mount utility for SigmaOS.
 //!
 //! Mounts/unmounts filesystems via the kernel VFS syscalls, or lists

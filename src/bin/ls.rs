@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! ls utility for SigmaOS.
 //!
 //! Lists directory contents via the listdir syscall.

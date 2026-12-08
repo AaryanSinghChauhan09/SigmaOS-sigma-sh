@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigma-init — SigmaOS-native PID 1 `/init`.
 //!
 //! A `no_std` static ELF built for `x86_64-unknown-none` that speaks

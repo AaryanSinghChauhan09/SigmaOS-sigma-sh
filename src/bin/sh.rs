@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sh — SigmaOS-native rescue shell for bare metal.
 //!
 //! Runs the full `sigma_sh::Shell` — every builtin, pipelines,

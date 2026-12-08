@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! ps utility for SigmaOS.
 //!
 //! Lists processes from the kernel process table via procinfo.

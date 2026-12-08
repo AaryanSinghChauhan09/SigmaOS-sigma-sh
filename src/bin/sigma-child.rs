@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigma-child — minimal SigmaOS-native user binary for SPAWN tests.
 //! Prints its pid and exits with status 42.
 

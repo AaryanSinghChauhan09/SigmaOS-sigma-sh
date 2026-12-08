@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigma-sh binary — rescue shell frontend.
 //!
 //! Uses the host std implementations of the Io/Fs/ProcTable/MemInfo/
