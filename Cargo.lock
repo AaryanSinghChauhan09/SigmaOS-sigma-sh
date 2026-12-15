@@ -12,3 +12,4 @@ dependencies = [
 [[package]]
 name = "sigmaos-sigma-sys"
 version = "0.1.0"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys.git?rev=9c4830a0c4cfc689d9096b32c2b74d912329404f#9c4830a0c4cfc689d9096b32c2b74d912329404f"

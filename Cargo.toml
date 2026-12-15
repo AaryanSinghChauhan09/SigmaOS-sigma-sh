@@ -66,4 +66,4 @@ test = false
 required-features = ["sigmaos-target"]
 
 [dependencies]
-sigmaos-sigma-sys = { path = "../SigmaOS-sigma-sys", features = ["x86_64"] }
+sigmaos-sigma-sys = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys.git", rev = "9c4830a0c4cfc689d9096b32c2b74d912329404f", features = ["x86_64"] }
