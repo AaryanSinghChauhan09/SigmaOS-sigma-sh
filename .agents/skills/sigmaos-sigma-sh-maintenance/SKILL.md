@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sigma-sh-maintenance
-description: Maintain SigmaOS-sigma-sh (sigmaos): Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging
+description: "Maintain SigmaOS-sigma-sh (sigmaos): Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging"
 ---
 
 # SigmaOS-sigma-sh Maintenance & Parity Skill
