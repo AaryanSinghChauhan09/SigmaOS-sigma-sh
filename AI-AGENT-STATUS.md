@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-sigma-sh
 - **Description:** Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging
-- **Implementation:** Rust crate — 10 source file(s), ~8316 LOC
+- **Implementation:** Rust — 10 source file(s), ~8316 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
