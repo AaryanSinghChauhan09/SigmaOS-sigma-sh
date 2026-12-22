@@ -45,7 +45,7 @@ Related SigmaOS **Core System** repositories:
 - [SigmaOS-sigma-sys](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys) — SigmaOS syscall ABI & userspace interface
 - [SigmaOS-initramfs](https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs) — SigmaOS initramfs builder & hook planner
 - [SigmaOS-sigma-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader) — SigmaOS bootloader
-- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer) — SigmaOS system installer
+- [SigmaOS-live-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer) — SigmaOS system installer
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — SigmaOS live & installable ISO builder
 
 ## License
