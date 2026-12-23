@@ -8,6 +8,7 @@ kind = "tool"
 version = "0.1.0"
 format = "source"
 id = "sigmaos-sigmaos-sigma-sh"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging"
 
