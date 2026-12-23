@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-sigma-sh"
+name = "SigmaOS-sigma-sh"
 kind = "tool"
 version = "0.1.0"
 format = "source"
